@@ -4,7 +4,7 @@ import datetime
 # Token ! 
 client = InferenceClient(
     model="gpt2",
-    token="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"
+    token=""
 )
 
 # აბრუნებს დროს
