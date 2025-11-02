@@ -1,7 +1,7 @@
 from huggingface_hub import InferenceClient
 import datetime
 
-# Token
+# Token ! 
 client = InferenceClient(
     model="gpt2",
     token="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"
